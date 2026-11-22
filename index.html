@@ -127,7 +127,7 @@
         "name": "Funciona per a instituts, o només per a primària?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Funciona per a qualsevol centre educatiu, sigui quin sigui el nivell: escoles d'educació infantil, CEIP o instituts."
+          "text": "Sí. Funciona a escoles d'infantil i primària, centres d'educació especial, instituts escola i instituts d'ESO, batxillerat i FP. A primària treballa amb el TP i els suports; a secundària, amb el professorat de guàrdia, i a l'institut escola, amb totes dues coses."
         }
       }
     ]
@@ -355,7 +355,59 @@
       display: inline-flex; align-items: center; justify-content: center;
       font-family: inherit; -webkit-tap-highlight-color: transparent;
     }
-    .hero-trust { text-align: inherit; }
+/* ── TIPUS DE CENTRE (escola · CEE · institut escola · institut) ── */
+    .hero-per { margin: -24px 0 32px; font-size: 14px; color: var(--ink-3); display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; }
+    .hero-per > span:first-child { font-weight: 500; color: #C9D2CB; margin-right: 2px; }
+    .hero-per button { font: inherit; font-size: 13.5px; font-weight: 600; letter-spacing: .02em; cursor: pointer; padding: 5px 14px; border: 1px solid rgba(244,242,234,.22); border-radius: 100px; background: rgba(244,242,234,.05); color: #F4F2EA; transition: border-color .15s, color .15s, background .15s; }
+    .hero-per button:hover, .hero-per button:focus-visible { border-color: #A8DDB5; color: #A8DDB5; background: rgba(168,221,181,.08); outline: none; }
+    @media (max-width: 899px) { .hero-per { justify-content: center; } }
+    .tc-modal { position: fixed; inset: 0; z-index: 1100; background: rgba(20,39,31,.62); display: flex; align-items: center; justify-content: center; padding: 16px; animation: tcFade .18s ease-out; }
+    .tc-modal[hidden] { display: none; }
+    @keyframes tcFade { from { opacity: 0; } to { opacity: 1; } }
+    .tc-box { background: var(--bg-2); border-radius: var(--r-lg); width: min(560px, 100%); max-height: calc(100dvh - 32px); overflow-y: auto; padding: 18px; box-shadow: 0 30px 80px -30px rgba(0,0,0,.5); }
+    .tc-box:focus { outline: none; }
+    .tc-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .tc-tabs { display: flex; gap: 6px; flex-wrap: wrap; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+    .tc-tabs::-webkit-scrollbar { display: none; }
+    .tc-tabs button { flex: none; }
+    .tc-tabs button { font: inherit; font-size: 13.5px; font-weight: 600; letter-spacing: .02em; cursor: pointer; padding: 6px 14px; border-radius: 100px; border: 1px solid var(--border); background: var(--bg); color: var(--ink-2); }
+    .tc-tabs button[aria-selected="true"] { background: var(--black); border-color: var(--black); color: #fff; }
+    .tc-right { display: flex; align-items: center; gap: 6px; flex: none; }
+    .tc-blob { width: 44px; height: 44px; padding: 0; border: 0; background: none; cursor: pointer; flex: none; -webkit-tap-highlight-color: transparent; }
+    .tc-blob svg { width: 100%; height: 100%; display: block; overflow: visible; }
+    .tc-blob .mo-eyes { --mo-track-travel: 3px; }
+    .tc-blob:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 50%; }
+    @media (max-width: 460px) { .tc-modal { padding: 12px; } .tc-box { padding: 14px; } .tc-head { gap: 8px; } .tc-tabs { flex-wrap: nowrap; gap: 4px; } .tc-tabs button { padding: 6px 10px; font-size: 13px; } .tc-blob { width: 38px; height: 38px; } .tc-close { width: 32px; height: 32px; font-size: 20px; } .tc-card { padding: 20px 18px; } }
+    @media (max-width: 360px) { .tc-modal { padding: 8px; } .tc-box { padding: 12px; max-height: calc(100dvh - 16px); } .tc-tabs button { padding: 5px 7px; font-size: 12.5px; } .tc-blob { width: 32px; height: 32px; } .tc-close { width: 30px; height: 30px; } .tc-card { padding: 16px 14px; } }
+    .tc-close { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); background: var(--bg); color: var(--ink-2); font-size: 22px; line-height: 1; cursor: pointer; }
+    .tc-close:hover { color: var(--black); border-color: var(--ink-3); }
+    .tc-grid { display: grid; }
+    .tc-card { display: none; }
+    .tc-modal[data-show="centre-escola"] #centre-escola, .tc-modal[data-show="centre-cee"] #centre-cee,
+    .tc-modal[data-show="centre-institut"] #centre-institut, .tc-modal[data-show="centre-institut-escola"] #centre-institut-escola { display: flex; }
+    .tc-card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 24px; flex-direction: column; gap: 14px; }
+    .tc-top { display: flex; align-items: center; gap: 12px; }
+    .tc-ic { width: 40px; height: 40px; border-radius: 10px; background: var(--blue-lt); color: var(--blue); display: grid; place-items: center; flex: none; }
+    .tc-ic svg { width: 22px; height: 22px; }
+    .tc-card h3 { font-size: 19px; font-weight: 600; color: var(--black); letter-spacing: -.01em; line-height: 1.25; }
+    .tc-card h3 small { display: block; font-size: 13px; font-weight: 500; color: var(--ink-3); letter-spacing: 0; margin-top: 2px; }
+    .tc-card > p { font-size: 15px; color: var(--ink-2); line-height: 1.55; }
+    .tc-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tc-tags span { font-size: 12.5px; font-weight: 500; color: var(--ink-2); background: var(--bg-2); border: 1px solid var(--border); border-radius: 100px; padding: 3px 10px; }
+    .tc-ex { margin-top: auto; border: 1px solid #CFE6D7; background: var(--blue-lt); border-radius: var(--r); padding: 14px 16px; font-size: 14px; line-height: 1.5; color: var(--ink); }
+    .tc-ex-q { display: block; font-weight: 600; color: var(--black); margin-bottom: 6px; }
+    .tc-ex-q time { font-weight: 500; color: var(--ink-3); margin-right: 6px; }
+    .tc-ex-a { display: flex; gap: 8px; }
+    .tc-ex-a b { color: var(--blue); font-weight: 600; flex: none; }
+    .tc-peu { font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+    .tc-peu b { color: var(--black); font-weight: 600; }
+    @media (max-width: 760px) {
+      .tc-grid { grid-template-columns: 1fr; gap: 14px; }
+      .tc-card { padding: 22px 20px; }
+      .hero-per { margin-top: -20px; font-size: 13px; }
+    }
+
+        .hero-trust { text-align: inherit; }
     .hero-badge {
       display: inline-flex; align-items: center; gap: 6px;
       background: var(--blue-lt); color: var(--blue);
@@ -1563,6 +1615,8 @@
     }
   </style>
   <link rel="stylesheet" href="/marca.css?v=3" />
+  <link rel="stylesheet" href="/marca/blob/motion.css" />
+  <link rel="stylesheet" href="/marca/blob/gaze.css" />
 </head>
 <body>
 
@@ -1613,6 +1667,7 @@
    <div class="hero-text">
     <h1>Gestiona absències i cobertures <em>en minuts,</em> no en hores</h1>
     <p><span class="brand-word"><span class="bw-1">Horar</span><span class="bw-ia">ia</span><span class="bw-3">Pro</span></span> proposa cobertures, notifica tothom afectat i elimina l'estrès de cada matí.</p>
+    <div class="hero-per"><span>Per a:</span><button type="button" data-tc-open="centre-escola" title="Escoles d'infantil i primària" data-track="tipus_centre_ceip">CEIP</button><button type="button" data-tc-open="centre-cee" title="Centres d'educació especial" data-track="tipus_centre_cee">CEE</button><button type="button" data-tc-open="centre-institut" title="Instituts" data-track="tipus_centre_ies">IES</button><button type="button" data-tc-open="centre-institut-escola" title="Instituts escola" data-track="tipus_centre_ie">IE</button></div>
     <div class="hero-actions">
       <a href="incorporacio.html" class="btn-primary" data-track="cta_hero_prova">Prova-ho gratis al teu centre</a>
       <a href="#contacte" class="btn-secondary" data-track="cta_hero_implantacio" onclick="event.preventDefault(); openDemoModal();">Implantació gratuïta, en parlem?</a>
@@ -1877,6 +1932,132 @@
 </section>
 
 <!-- FUNCIONALITATS -->
+<!-- TIPUS DE CENTRE (finestra que s'obre des dels botons CEIP/CEE/IES/IE del hero; no és una secció de la landing) -->
+<div class="tc-modal" id="tcModal" role="dialog" aria-modal="true" aria-label="HorariaPro segons el tipus de centre" hidden>
+  <div class="tc-box" tabindex="-1">
+    <div class="tc-head">
+      <div class="tc-tabs" role="tablist" aria-label="Tipus de centre">
+        <button type="button" role="tab" data-tc="centre-escola" title="Escoles d'infantil i primària">CEIP</button>
+        <button type="button" role="tab" data-tc="centre-cee" title="Centres d'educació especial">CEE</button>
+        <button type="button" role="tab" data-tc="centre-institut" title="Instituts">IES</button>
+        <button type="button" role="tab" data-tc="centre-institut-escola" title="Instituts escola">IE</button>
+      </div>
+      <div class="tc-right">
+        <button type="button" class="tc-blob" id="tcBlob" aria-label="Horaria" title="Horaria"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" style="--mo-phase:-36ms;--mo-bob-phase:-457ms;--mo-blink:3779ms;--mo-blink-phase:-3151ms;--mo-look-x:-1.95;--mo-look-mx:1.95;--mo-look-y:1.25;--mo-look-my:1.25;--mo-saccade:5881ms;--mo-saccade-phase:-3025ms;--mo-head:#82ba60;--mo-eye:#0c1109"><g class="mo-root mo-always"><g class="mo-breathe"><g class="mo-bob"><g fill="#82ba60"><path d="M83.68 50.84C83.57 59.58 73.13 72.48 65.16 76.52C57.19 80.55 44.21 79.33 35.87 75.05C27.52 70.77 15.14 58.98 15.1 50.84C15.05 42.69 27.15 30.64 35.6 26.17C44.05 21.71 57.79 19.95 65.81 24.06C73.82 28.17 83.79 42.09 83.68 50.84Z"/></g><g fill="#0c1109" class="mo-eyes"><g class="mo-eye" style="--mo-wrap:-1;--mo-lean:4.12;transform-origin:38.64px 47.9px"><path d="M41.24 48.09C40.66 56.01 40.66 56.01 38.07 55.82C35.48 55.63 35.48 55.63 36.05 47.71C36.62 39.79 36.62 39.79 39.21 39.98C41.81 40.17 41.81 40.17 41.24 48.09Z"/></g><g class="mo-eye" style="--mo-wrap:1;--mo-lean:1.45;transform-origin:59.49px 48.12px"><path d="M62.08 48.19C61.91 55.14 61.91 55.14 59.31 55.08C56.72 55.01 56.72 55.01 56.9 48.05C57.08 41.1 57.08 41.1 59.67 41.17C62.26 41.23 62.26 41.23 62.08 48.19Z"/></g></g></g></g></g></svg></button>
+        <button type="button" class="tc-close" id="tcClose" aria-label="Tancar">×</button>
+      </div>
+    </div>
+
+    <div class="tc-grid">
+      <article class="tc-card" id="centre-escola">
+        <div class="tc-top">
+          <span class="tc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 5l9 5.5"/><path d="M5 9.5V19h14V9.5"/><path d="M10 19v-5h4v5"/></svg></span>
+          <h3>Escoles d'infantil i primària<small>CEIP, escoles d'infantil i ZER</small></h3>
+        </div>
+        <p>Primer qui ja és al grup o fa suport; el TP, només quan no hi ha res més, i amb el deute anotat perquè es retorni.</p>
+        <div class="tc-tags"><span>TP i deute de TP</span><span>Suports i desdoblaments</span><span>Pati per cicles</span></div>
+        <div class="tc-ex">
+          <span class="tc-ex-q"><time>Dimarts, 9:00</time>Falta la tutora de 3r A.</span>
+          <span class="tc-ex-a"><b>Horaria:</b><span>la mestra de suport del cicle ja és a 3r A. Ningú perd el TP.</span></span>
+        </div>
+        <p class="tc-peu"><b>Les normes les escrius tu, en paraules teves.</b> Si al teu centre primer cobreix algú del mateix cicle, o es prioritza desfer els desdoblaments i els suports, Horaria ho té en compte.</p>
+      </article>
+
+      <article class="tc-card" id="centre-cee">
+        <div class="tc-top">
+          <span class="tc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7.5" r="2.5"/><circle cx="16.5" cy="9" r="2"/><path d="M4 19c0-3 2.3-5 5-5s5 2 5 5"/><path d="M14.5 14.6c.6-.4 1.3-.6 2-.6 2 0 3.5 1.6 3.5 4"/></svg></span>
+          <h3>Centres d'educació especial<small>CEE, SIEI i escolaritat compartida</small></h3>
+        </div>
+        <p>Grups petits que no es poden quedar sense un adult de referència. Horaria prioritza qui coneix els alumnes: educadores, vetlladores, PAE i especialistes.</p>
+        <div class="tc-tags"><span>Educadores i PAE</span><span>Adult de referència</span><span>Escolaritat compartida</span></div>
+        <div class="tc-ex">
+          <span class="tc-ex-q"><time>Dijous, 11:30</time>Falta el tutor d'un grup de 6 alumnes.</span>
+          <span class="tc-ex-a"><b>Horaria:</b><span>l'educadora del grup s'hi queda i la mestra d'audició i llenguatge hi fa la sessió.</span></span>
+        </div>
+        <p class="tc-peu"><b>Les normes les escrius tu, en paraules teves.</b> Si al teu centre un grup no pot canviar d'adult de referència, o la vetlladora no es pot quedar sola amb el grup, Horaria ho té en compte.</p>
+      </article>
+
+      <article class="tc-card" id="centre-institut-escola">
+        <div class="tc-top">
+          <span class="tc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="8" height="10" rx="1"/><rect x="13" y="5" width="8" height="14" rx="1"/><path d="M6 13h2M16 9h2M16 13h2"/></svg></span>
+          <h3>Instituts escola<small>De P3 a 4t d'ESO, en un sol claustre</small></h3>
+        </div>
+        <p>Dues etapes amb normes diferents: TP a primària, guàrdies a secundària, i especialistes que fan classe a totes dues. Horaria aplica la norma que toca a cada grup.</p>
+        <div class="tc-tags"><span>TP a primària</span><span>Guàrdies a l'ESO</span><span>Desdoblaments a primària</span><span>Docents de les dues etapes</span></div>
+        <div class="tc-ex">
+          <span class="tc-ex-q"><time>Dilluns, 10:00</time>Falten la tutora de 2n i el professor de Matemàtiques de 1r d'ESO.</span>
+          <span class="tc-ex-a"><b>Horaria:</b><span>a 2n, el mestre de suport de cicle inicial; a 1r d'ESO, la professora que fa guàrdia a aquesta hora.</span></span>
+        </div>
+        <p class="tc-peu"><b>Les normes les escrius tu, en paraules teves.</b> Si al teu centre els desdoblaments de primària es desfan abans de tocar un TP, o a l'ESO entra primer qui fa guàrdia i qui ja dona classe a aquell grup, Horaria ho té en compte.</p>
+      </article>
+
+      <article class="tc-card" id="centre-institut">
+        <div class="tc-top">
+          <span class="tc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 12 4l9 5-9 5z"/><path d="M7 11.2V16c0 1.4 2.2 3 5 3s5-1.6 5-3v-4.8"/><path d="M21 9v5"/></svg></span>
+          <h3>Instituts<small>ESO, batxillerat i formació professional</small></h3>
+        </div>
+        <p>Cada hora hi ha professorat de guàrdia. Horaria reparteix les guàrdies perquè no les facin sempre els mateixos i avisa qui entra a l'aula amb les tasques que ha deixat el docent absent.</p>
+        <div class="tc-tags"><span>Professorat de guàrdia</span><span>Guàrdies equilibrades</span><span>Guàrdies de pati</span><span>Tasques per al grup</span></div>
+        <div class="tc-ex">
+          <span class="tc-ex-q"><time>Dimecres, 3a hora</time>Falta la professora d'Anglès de 4t d'ESO B.</span>
+          <span class="tc-ex-a"><b>Horaria:</b><span>en Pau, que fa guàrdia a 3a hora i en porta menys aquest mes. Li arriba el correu amb l'aula i les tasques.</span></span>
+        </div>
+        <p class="tc-peu"><b>Les normes les escrius tu, en paraules teves.</b> Si al teu centre la guàrdia de batxillerat va abans que la d'ESO, o ningú fa més de dues guàrdies el mateix dia, Horaria ho té en compte.</p>
+      </article>
+    </div>
+  </div>
+</div>
+<script>
+  /* Botons CEIP/CEE/IES/IE del hero: obren la finestra amb la targeta del tipus de centre triat */
+  (function () {
+    var m = document.getElementById('tcModal'); if (!m) return;
+    var last = null;
+    function show(id) {
+      m.setAttribute('data-show', id);
+      m.querySelectorAll('.tc-tabs button').forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-tc') === id ? 'true' : 'false'); });
+    }
+    function open(id, from) {
+      last = from || null; show(id); m.hidden = false; mira(); cara('happy', 1400);
+      document.documentElement.style.overflow = 'hidden';
+      m.querySelector(".tc-box").focus({ preventScroll: true });
+    }
+    function close() {
+      m.hidden = true; document.documentElement.style.overflow = '';
+      if (last) last.focus();
+    }
+    document.querySelectorAll('[data-tc-open]').forEach(function (b) {
+      b.addEventListener('click', function () { open(b.getAttribute('data-tc-open'), b); });
+    });
+    m.querySelectorAll('.tc-tabs button').forEach(function (b) {
+      b.addEventListener('click', function () { show(b.getAttribute('data-tc')); cara('happy', 1400); });
+    });
+    /* Horaria (el blob del xat): ulls que segueixen el ratolí i cara contenta en canviar de pestanya o en tocar-la */
+    var blob = document.getElementById('tcBlob'), svg = blob.querySelector('svg'), root = svg.querySelector('.mo-root'), tCara, mirada;
+    var EXPR = {"happy":"--mo-esx:1.72;--mo-esy:0.3;--mo-tilt:8;--mo-edy:-1.5;--mo-edx:1.5;--mo-esx2:0.08;--mo-esy2:0.05;--mo-tilt2:-16;--mo-lock:1;--mo-bdy:-2.2","love":"--mo-esx:0.86;--mo-esy:1.28;--mo-tilt:-14;--mo-edy:-0.5;--mo-edx:-0.35;--mo-esx2:0.05;--mo-esy2:0.06;--mo-tilt2:6;--mo-lock:1;--mo-bdy:-1.6"};
+    var CLAUS = ['--mo-esx','--mo-esy','--mo-tilt','--mo-edy','--mo-edx','--mo-esx2','--mo-esy2','--mo-tilt2','--mo-lock','--mo-bdy'];
+    function cara(nom, ms) {
+      clearTimeout(tCara);
+      CLAUS.forEach(function (k) { svg.style.removeProperty(k); });
+      root.classList.remove('mo-expr');
+      if (!EXPR[nom]) return;
+      EXPR[nom].split(';').forEach(function (d) { var p = d.split(':'); svg.style.setProperty(p[0], p[1]); });
+      root.classList.add('mo-expr');
+      if (ms) tCara = setTimeout(function () { cara('idle'); }, ms);
+    }
+    blob.addEventListener('click', function () { cara('love', 1600); });
+    function mira() {
+      if (mirada) return;
+      mirada = import('/marca/blob/gaze.js').then(function (g) { return g.gaze(svg, { target: 'pointer', travel: 3 }); }).catch(function () {});
+    }
+    document.getElementById('tcClose').addEventListener('click', close);
+    m.addEventListener('click', function (e) { if (e.target === m) close(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+    /* Enllaç directe: horariapro.com/#ies, #ceip, #cee o #ie obre la finestra */
+    var curt = { '#ceip': 'centre-escola', '#cee': 'centre-cee', '#ies': 'centre-institut', '#ie': 'centre-institut-escola' }[location.hash.toLowerCase()];
+    if (curt) open(curt);
+  })();
+</script>
+
 <section id="funcionalitats" class="vista-func" style="background: var(--bg);">
   <div class="section-inner">
     <a class="vista-back" href="#">← Tornar a la pàgina principal</a>
@@ -2678,7 +2859,7 @@
           <span>Funciona per a instituts, o només per a primària?</span>
           <span class="faq-icon">+</span>
         </button>
-        <div class="faq-answer"><p>Funciona per a qualsevol centre educatiu, sigui quin sigui el nivell: escoles d'educació infantil, CEIP o instituts.</p></div>
+        <div class="faq-answer"><p>Sí. Funciona a escoles d'infantil i primària, centres d'educació especial, instituts escola i instituts d'ESO, batxillerat i FP. A primària treballa amb el TP i els suports; a secundària, amb el professorat de guàrdia, i a l'institut escola, amb totes dues coses.</p></div>
       </div>
 
     </div>
