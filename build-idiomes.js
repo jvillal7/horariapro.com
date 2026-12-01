@@ -20,9 +20,13 @@ const CHECK = process.argv.includes('--check');
 
 // Pàgines a traduir: fitxer CA → nom del fitxer a cada idioma
 const PAGES = [
+  { ca: 'model-normes-guardies.html', es: 'modelo-normas-guardias.html', va: 'model-normes-guardies.html' },
+  { ca: 'absencies-educacio-especial-cee-siei.html', es: 'ausencias-educacion-especial.html', va: 'absencies-educacio-especial.html' },
+  { ca: 'guardies-institut-secundaria.html', es: 'guardias-instituto-secundaria.html', va: 'guardies-institut-secundaria.html' },
+  { ca: 'qui-hi-ha-darrere.html', es: 'quien-hay-detras.html', va: 'qui-hi-ha-darrere.html' },
+  { ca: 'per-que-vaig-crear-horariapro.html', es: 'por-que-cree-horariapro.html', va: 'per-que-vaig-crear-horariapro.html' },
   { ca: 'guia-guardies-centre-educatiu.html', es: 'guia-guardias-centro-educativo.html', va: 'guia-guardies-centre-educatiu.html' },
   { ca: 'guia-cobertures-professorat.html', es: 'guia-sustituciones-profesorado.html', va: 'guia-cobertures-professorat.html' },
-  { ca: 'gestio-pati-absencia-mestre.html', es: 'gestion-patio-ausencia-maestro.html', va: 'gestio-pati-absencia-mestre.html' },
   { ca: 'presentacio-seminari-caps-estudis.html', es: 'presentacion-seminario-jefes-estudios.html', va: 'presentacio-seminari-caps-estudis.html' },
   { ca: 'blog.html', es: 'blog.html', va: 'blog.html' },
 ];
@@ -150,7 +154,8 @@ function jsonLd(html, page, lang, T) {
       for (const k of ['headline', 'name', 'description', 'inLanguage']) {
         if (typeof data[k] === 'string') data[k] = k === 'inLanguage' ? HTML_LANG[lang] : T(data[k]);
       }
-      if (data.author && typeof data.author.jobTitle === 'string') data.author.jobTitle = T(data.author.jobTitle);
+      for (const p of [data.author, data.mainEntity]) if (p && typeof p.jobTitle === 'string') p.jobTitle = T(p.jobTitle);
+      if (data.mainEntity && data.mainEntity.url) data.mainEntity.url = urlFor(page, lang);
       if (data.url) data.url = urlFor(page, lang);
       if (data.mainEntityOfPage) data.mainEntityOfPage = urlFor(page, lang);
     }
