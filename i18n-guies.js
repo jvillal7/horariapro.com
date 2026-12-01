@@ -8,7 +8,7 @@
   'use strict';
   if (!window.HPI18N || !HPI18N.add) return;
 
-  HPI18N.add([
+  var ROWS = [
     // ── Comú ──
     ['HorariaPro', 'HorariaPro'],
     ['Guies', 'Guías'],
@@ -32,13 +32,13 @@
     ['© 2026 HorariaPro. Tots els drets reservats.', '© 2026 HorariaPro. Todos los derechos reservados.'],
 
     // ── Guia de cobertures: meta i capçalera ──
-    ["Gestió de cobertures del professorat: guia per a caps d'estudis — HorariaPro", 'Gestión de sustituciones del profesorado: guía para jefaturas de estudios — HorariaPro'],
+    ["Gestió de cobertures del professorat: guia per a caps d'estudis — HorariaPro", 'Gestión de guardias y sustituciones del profesorado: guía para jefaturas de estudios — HorariaPro'],
     ["Com organitzar les cobertures i absències del professorat sense perdre hores cada matí: què fa malament l'Excel, com ho cobreixen Clickedu i Gescola, i com ho resol HorariaPro amb IA.", 'Cómo organizar las sustituciones y ausencias del profesorado sin perder horas cada mañana: qué hace mal el Excel, cómo lo cubren Clickedu y Gescola, y cómo lo resuelve HorariaPro con IA.'],
-    ["Gestió de cobertures del professorat: guia per a caps d'estudis", 'Gestión de sustituciones del profesorado: guía para jefaturas de estudios'],
+    ["Gestió de cobertures del professorat: guia per a caps d'estudis", 'Gestión de guardias y sustituciones del profesorado: guía para jefaturas de estudios'],
     ['Com organitzar les cobertures i absències del professorat sense perdre hores cada matí.', 'Cómo organizar las sustituciones y ausencias del profesorado sin perder horas cada mañana.'],
-    ['Gestió de cobertures del professorat', 'Gestión de sustituciones del profesorado'],
+    ['Gestió de cobertures del professorat', 'Gestión de guardias y sustituciones del profesorado'],
     ['Qui vigila el pati si falta un mestre?', '¿Quién vigila el patio si falta un maestro?'],
-    ['Gestió de cobertures del professorat: com deixar de perdre-hi el matí sencer', 'Gestión de sustituciones del profesorado: cómo dejar de perder la mañana entera'],
+    ['Gestió de cobertures del professorat: com deixar de perdre-hi el matí sencer', 'Gestión de guardias y sustituciones del profesorado: cómo dejar de perder la mañana entera'],
 
     // ── Guia de cobertures: cos ──
     ['El problema de cada matí', 'El problema de cada mañana'],
@@ -105,7 +105,7 @@
     ["El registre queda desat igual que qualsevol altra cobertura, per a l'historial del centre.", 'El registro queda guardado igual que cualquier otra sustitución, para el historial del centro.'],
     ['El resultat:', 'El resultado:'],
     ["el pati mai depèn que algú se'n recorde a última hora.", 'el patio nunca depende de que alguien se acuerde a última hora.'],
-    ['Gestió de cobertures del professorat: guia completa →', 'Gestión de sustituciones del profesorado: guía completa →'],
+    ['Gestió de cobertures del professorat: guia completa →', 'Gestión de guardias y sustituciones del profesorado: guía completa →'],
     ['Qui vigila el pati si falta el mestre que li tocava?', '¿Quién vigila el patio si falta el maestro al que le tocaba?'],
     ["El cap d'estudis ha de trobar un altre docent disponible en aquesta franja per cobrir el torn. Si els torns de pati es porten en paper o de memòria, és fàcil que aquest pas s'oblidi fins a l'últim moment.",
      'El jefe de estudios tiene que encontrar a otro docente disponible en esa franja para cubrir el turno. Si los turnos de patio se llevan en papel o de memoria, es fácil que ese paso se olvide hasta el último momento.'],
@@ -155,7 +155,7 @@
      'Después de la presentación, las asistentes compartieron dudas y preocupaciones comunes. Esta parte es, para mí, la más valiosa: ver que los problemas de cada escuela se parecen más de lo que parece, y que hay mucho trabajo de coordinación que una herramienta puede quitar de las manos de la jefa de estudios.'],
     ["Si ets cap d'estudis i vols veure com funcionaria amb l'horari del teu centre, pots fer una prova gratuïta o escriure'ns i t'ho ensenyem.",
      'Si eres jefe o jefa de estudios y quieres ver cómo funcionaría con el horario de tu centro, puedes hacer una prueba gratuita o escribirnos y te lo enseñamos.'],
-    ["Gestió de cobertures del professorat: guia per a caps d'estudis →", 'Gestión de sustituciones del profesorado: guía para jefaturas de estudios →'],
+    ["Gestió de cobertures del professorat: guia per a caps d'estudis →", 'Gestión de guardias y sustituciones del profesorado: guía para jefaturas de estudios →'],
     ['La notícia original al web del Servei Educatiu Vallès Occidental III →', 'La noticia original en la web del Servicio Educativo Vallès Occidental III →'],
 
     // ── Blog ──
@@ -182,6 +182,93 @@
      'Noticia del Servicio Educativo Vallès Occidental III sobre la presentación de HorariaPro en la primera sesión del seminario de jefaturas de estudios de primaria (30 de septiembre de 2026).'],
     ['Llegeix la notícia al web del Servei Educatiu →', 'Lee la noticia en la web del Servicio Educativo →'],
     ["Presentat al seminari de caps d'estudis del Vallès Occidental →", 'Presentado en el seminario de jefaturas de estudios del Vallès Occidental →'],
-    ['Com va anar la presentació: la crònica →', 'Cómo fue la presentación: la crónica →']
-  ]);
+    ['Com va anar la presentació: la crònica →', 'Cómo fue la presentación: la crónica →'],
+
+    // ── Blog: meta i textos alternatius de les imatges ──
+    ["Guies i cròniques d'HorariaPro per a caps d'estudis i equips directius: cobertures, torns de pati i el que anem aprenent amb els centres.",
+     'Guías y crónicas de HorariaPro para jefaturas de estudios y equipos directivos: guardias, sustituciones, turnos de patio y lo que vamos aprendiendo con los centros.',
+     "Guies i cròniques d'HorariaPro per a caps d'estudis i equips directius: guàrdies, cobertures, torns de pati i el que anem aprenent amb els centres."],
+    ["Guies i cròniques d'HorariaPro per a caps d'estudis i equips directius.", 'Guías y crónicas de HorariaPro para jefaturas de estudios y equipos directivos.'],
+    ["Jorge Villalba presentant HorariaPro davant d'una pantalla al seminari de caps d'estudis", 'Jorge Villalba presentando HorariaPro delante de una pantalla en el seminario de jefaturas de estudios'],
+    ["Jorge Villalba explicant HorariaPro al costat de la pantalla, al seminari de caps d'estudis", 'Jorge Villalba explicando HorariaPro junto a la pantalla, en el seminario de jefaturas de estudios'],
+    ["Jorge Villalba mostrant en pantalla una proposta de cobertura d'HorariaPro durant la presentació", 'Jorge Villalba mostrando en pantalla una propuesta de sustitución de HorariaPro durante la presentación'],
+    // Noms propis de plataformes: al País Valencià la de referència és ITACA
+    ['Clickedu', 'Clickedu', 'ITACA'],
+    ['Gescola', 'Gescola', 'Clickedu']
+  ];
+
+  // ── Variants valencianes ──
+  // Només els textos que canvien respecte del català (la resta es manté igual).
+  // Les fan servir les pàgines estàtiques de /va/ (generades amb `node build-idiomes.js`).
+  var VA = {
+    "Gestió de cobertures del professorat: guia per a caps d'estudis — HorariaPro": "Gestió de guàrdies i cobertures del professorat: guia per a caps d'estudis — HorariaPro",
+    "Gestió de cobertures del professorat: guia per a caps d'estudis": "Gestió de guàrdies i cobertures del professorat: guia per a caps d'estudis",
+    "Gestió de cobertures del professorat: guia per a caps d'estudis →": "Gestió de guàrdies i cobertures del professorat: guia per a caps d'estudis →",
+    'Gestió de cobertures del professorat: com deixar de perdre-hi el matí sencer': 'Gestió de guàrdies i cobertures del professorat: com deixar de perdre-hi el matí sencer',
+    'Gestió de cobertures del professorat': 'Gestió de guàrdies i cobertures',
+    'Gestió de cobertures del professorat: guia completa →': 'Gestió de guàrdies i cobertures del professorat: guia completa →',
+    "Com organitzar les cobertures i absències del professorat sense perdre hores cada matí: què fa malament l'Excel, com ho cobreixen Clickedu i Gescola, i com ho resol HorariaPro amb IA.":
+      "Com organitzar les guàrdies i absències del professorat sense perdre hores cada matí: què fa malament l'Excel, què oferixen ITACA i les plataformes de gestió, i com ho resol HorariaPro amb IA.",
+    'Com organitzar les cobertures i absències del professorat sense perdre hores cada matí.': 'Com organitzar les guàrdies i absències del professorat sense perdre hores cada matí.',
+    "Falta un mestre. Cal repassar qui té hores lliures o de suport en aquesta franja, comprovar que no coincideixi amb res més, avisar la persona, i fer-ho de nou si falta algú altre el mateix dia. En un centre de mida mitjana, aquest procés —fet a mà, amb l'horari en paper o en un Excel— es pot menjar fàcilment 30-60 minuts cada matí del cap d'estudis, just quan més falta fa aquest temps per a altres coses.":
+      "Falta un mestre. Cal repassar qui té hores lliures o de suport en esta franja, comprovar que no coincidisca amb res més, avisar la persona, i tornar a fer-ho si falta algú altre el mateix dia. En un centre de grandària mitjana, este procés —fet a mà, amb l'horari en paper o en un Excel— es pot menjar fàcilment 30-60 minuts cada matí del cap d'estudis, just quan més falta fa este temps per a altres coses.",
+    "No és un problema d'organització: és un problema d'eina. Repassar un horari sencer per trobar qui pot cobrir una franja és exactament el tipus de tasca que no hauria de fer una persona a mà cada dia.":
+      "No és un problema d'organització: és un problema d'eina. Repassar un horari sencer per a trobar qui pot cobrir una franja és exactament el tipus de tasca que no hauria de fer una persona a mà cada dia.",
+    'Com ho cobreixen les plataformes de gestió de centres': 'Què oferixen les plataformes de gestió de centres',
+    'La majoria de centres ja tenen contractada alguna plataforma de gestió acadèmica —': 'La majoria de centres ja treballen amb alguna plataforma de gestió acadèmica —',
+    'són les més esteses a Catalunya— per a notes, comunicació amb famílies, facturació, etc. Totes dues incorporen un mòdul de "guàrdies i substitucions": el cap d\'estudis crea la incidència i assigna manualment qui cobreix.':
+      "són les més esteses als centres valencians— per a la matrícula, les notes, la comunicació amb les famílies, etc. Permeten registrar les absències, però la decisió de qui fa cada guàrdia la continua prenent el cap d'estudis, a mà.",
+    "Funciona, però és un mòdul secundari dins d'una eina molt més gran pensada per a tot el centre. L'assignació continua sent manual: la plataforma et deixa registrar-ho i que el substitut ho vegi al seu horari, però no et diu":
+      "Funciona, però és una part secundària dins d'una eina molt més gran pensada per a tot el centre. L'assignació continua sent manual: la plataforma et deixa registrar-ho, però no et diu",
+    'hauria de cobrir cada franja. Aquesta decisió —la part que realment consumeix temps— continua sent teva.': 'hauria de cobrir cada franja. Esta decisió —la part que realment consumix temps— continua sent teua.',
+    "HorariaPro no substitueix la plataforma de gestió acadèmica del centre (notes, famílies...) — és una eina especialitzada només en absències i cobertures, i es pot fer servir en paral·lel amb el que ja tingueu. La diferència és que la":
+      "HorariaPro no substituïx la plataforma de gestió acadèmica del centre (notes, famílies...): és una eina especialitzada només en absències i guàrdies, i es pot fer servir en paral·lel amb el que ja tingau. La diferència és que la",
+    ", analitzant l'horari real de tots els docents: qui té hores lliures, de suport o de substitució en aquesta franja concreta, sense que ningú hagi de repassar-ho a mà.":
+      ", analitzant l'horari real de tots els docents: qui té hores lliures, de suport o de guàrdia en esta franja concreta, sense que ningú haja de repassar-ho a mà.",
+    "Tothom afectat (el cobridor, el tutor, el coordinador de cicle) rep la notificació automàticament, sense haver d'avisar un per un.":
+      "Totes les persones afectades (qui cobrix, el tutor, el coordinador de cicle) reben l'avís automàticament, sense haver d'avisar una per una.",
+    'Qui organitza les cobertures quan falta un mestre a un centre educatiu?': 'Qui organitza les guàrdies quan falta un mestre en un centre educatiu?',
+    "Normalment el cap d'estudis, que revisa qui té hores lliures o de suport en aquesta franja i decideix qui cobreix el grup. En centres grans aquest procés es pot allargar bastant si es fa a mà.":
+      "Normalment el cap d'estudis, que revisa qui té hores lliures o de suport en esta franja i decidix qui cobrix el grup. En centres grans este procés es pot allargar prou si es fa a mà.",
+    'Es pot automatitzar la gestió de cobertures internes del professorat?': 'Es pot automatitzar la gestió de guàrdies del professorat?',
+    'Quina diferència hi ha entre HorariaPro i plataformes com Clickedu o Gescola?': 'Quina diferència hi ha entre HorariaPro i plataformes com ITACA o Clickedu?',
+    'Clickedu i Gescola són plataformes de gestió acadèmica completes on les substitucions són un mòdul més, d\'assignació manual. HorariaPro és una eina especialitzada només en absències i cobertures, amb IA que proposa la solució en minuts, i es pot fer servir juntament amb la plataforma que ja tingui el centre.':
+      "ITACA i Clickedu són plataformes de gestió acadèmica completes on les absències són una part més i les guàrdies s'assignen a mà. HorariaPro és una eina especialitzada només en absències i guàrdies, amb IA que proposa la solució en minuts, i es pot fer servir juntament amb la plataforma que ja tinga el centre.",
+    'Quant costa un programa de gestió de cobertures per a un centre educatiu?': 'Quant costa un programa de gestió de guàrdies per a un centre educatiu?',
+
+    // Pati
+    "A diferència d'una aula, el pati no té un horari de referència únic al qual mirar: hi ha diversos docents de torn alhora, cobrint diferents zones. Quan un d'ells falta, cal trobar de seguida algú altre disponible en aquesta franja — i si els torns es porten en paper o de memòria, és fàcil que aquest pas s'oblidi fins que algú se n'adona ja al pati, amb menys adults supervisant més alumnes dels previstos.":
+      "A diferència d'una aula, el pati no té un horari de referència únic al qual mirar: hi ha diversos docents de torn alhora, cobrint zones diferents. Quan un d'ells falta, cal trobar de seguida algú altre disponible en esta franja, i si els torns es porten en paper o de memòria, és fàcil que este pas s'oblide fins que algú se n'adona ja al pati, amb menys adults vigilant més alumnes dels previstos.",
+    "El més habitual és tindre els torns de pati fixats en un document a part (paper, PDF o full de càlcul), separat de l'horari lectiu i de la gestió d'absències. Quan falta un mestre amb torn de pati, el cap d'estudis ha de recordar consultar-lo específicament —a banda de cobrir les seves classes— i buscar manualment qui té disponibilitat en aquesta franja concreta.":
+      "El més habitual és tindre els torns de pati fixats en un document a part (paper, PDF o full de càlcul), separat de l'horari lectiu i de la gestió d'absències. Quan falta un mestre amb torn de pati, el cap d'estudis ha de recordar consultar-lo específicament —a banda de cobrir les seues classes— i buscar manualment qui té disponibilitat en esta franja concreta.",
+    "Els torns de pati viuen dins de la mateixa eina que la resta de l'horari, no en un document a part. Quan un docent amb torn de pati notifica una absència, HorariaPro ho detecta automàticament i proposa qui el pot cobrir, exactament igual que amb una cobertura d'aula — sense un pas manual addicional que es pugui oblidar.":
+      "Els torns de pati viuen dins de la mateixa eina que la resta de l'horari, no en un document a part. Quan un docent amb torn de pati notifica una absència, HorariaPro ho detecta automàticament i proposa qui el pot cobrir, exactament igual que amb una guàrdia d'aula, sense un pas manual addicional que es puga oblidar.",
+    "El cap d'estudis ha de trobar un altre docent disponible en aquesta franja per cobrir el torn. Si els torns de pati es porten en paper o de memòria, és fàcil que aquest pas s'oblidi fins a l'últim moment.":
+      "El cap d'estudis ha de trobar un altre docent disponible en esta franja per a cobrir el torn. Si els torns de pati es porten en paper o de memòria, és fàcil que este pas s'oblide fins a l'últim moment.",
+    "Com organitzar els torns de pati quan falta un mestre sense deixar el pati descobert ni recórrer a l'últim moment a qui passi pel passadís.":
+      "Com organitzar els torns de pati quan falta un mestre sense deixar el pati descobert ni recórrer a l'últim moment a qui passe pel corredor.",
+
+    // Crònica del seminari
+    "El 30 de setembre de 2026 vaig tenir l'oportunitat de presentar HorariaPro a la primera sessió del seminari de caps d'estudis de primària del":
+      "El 30 de setembre de 2026 vaig tindre l'oportunitat de presentar HorariaPro a la primera sessió del seminari de caps d'estudis de primària del",
+    ". Per a una eina nascuda dins d'una escola, que unes quantes caps d'estudis de la comarca t'escoltin és un d'aquells moments que fan que valgui la pena tot el camí fet.":
+      ". Per a una eina nascuda dins d'una escola, que unes quantes caps d'estudis de la comarca t'escolten és un d'eixos moments que fan que valga la pena tot el camí fet.",
+    "HorariaPro no neix d'una idea de despatx. Neix d'una escola, de veure com cada matí el cap d'estudis dedica un temps enorme a una tasca repetitiva: repassar l'horari per saber qui pot cobrir una absència, avisar tothom i refer-ho si en falta un altre.":
+      "HorariaPro no naix d'una idea de despatx. Naix d'una escola, de veure com cada matí el cap d'estudis dedica un temps enorme a una tasca repetitiva: repassar l'horari per a saber qui pot cobrir una absència, avisar tothom i refer-ho si en falta un altre.",
+    "L'aplicació ha estat testejada durant el darrer curs juntament amb l'equip directiu de l'escola, amb el seu horari i les seves absències reals. Aquesta és la part que més interessa a una cap d'estudis: no una demostració de laboratori, sinó una eina que ja ha viscut un curs de substitucions, canvis d'última hora i imprevistos.":
+      "L'aplicació s'ha provat durant l'últim curs juntament amb l'equip directiu de l'escola, amb el seu horari i les seues absències reals. Esta és la part que més interessa a una cap d'estudis: no una demostració de laboratori, sinó una eina que ja ha viscut un curs de substitucions, canvis d'última hora i imprevistos.",
+    'amb la plataforma de gestió que ja tingui el centre.': 'amb la plataforma de gestió que ja tinga el centre.',
+    "Després de la presentació, les assistents van compartir dubtes i preocupacions comunes. Aquesta part és, per a mi, la més valuosa: veure que els problemes de cada escola s'assemblen més del que sembla, i que hi ha molta feina de coordinació que una eina pot treure de les mans de la cap d'estudis.":
+      "Després de la presentació, les assistents van compartir dubtes i preocupacions comunes. Esta part és, per a mi, la més valuosa: veure que els problemes de cada escola s'assemblen més del que pareix, i que hi ha molta faena de coordinació que una eina pot llevar de les mans de la cap d'estudis.",
+
+    // Blog
+    "Què fa malament l'Excel, com ho cobreixen Clickedu i Gescola, i com ho resol HorariaPro amb IA.":
+      "Què fa malament l'Excel, què oferixen ITACA i les plataformes de gestió, i com ho resol HorariaPro amb IA."
+  };
+  var usats = {};
+  ROWS.forEach(function (r) { if (VA[r[0]] && !r[2]) { r[2] = VA[r[0]]; usats[r[0]] = 1; } });
+  // Si un text valencià no troba la seua fila (s'ha canviat el català), avisa a la consola
+  var orfes = Object.keys(VA).filter(function (k) { return !usats[k]; });
+  if (orfes.length && window.console) console.warn('[i18n-guies] variants valencianes sense fila:', orfes);
+  HPI18N.add(ROWS);
 })();

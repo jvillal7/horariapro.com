@@ -738,7 +738,11 @@
     trigger.addEventListener('click', function (e) { e.stopPropagation(); setOpen(!sw.hasAttribute('data-open')); });
     sw.addEventListener('click', function (e) {
       var b = e.target.closest('[data-set-lang]');
-      if (b) { setLang(b.getAttribute('data-set-lang'), true); setOpen(false); }
+      if (b) {
+        var to = b.getAttribute('data-set-lang');
+        if (goAlternate(to, true)) return;
+        setLang(to, true); setOpen(false);
+      }
     });
     document.addEventListener('click', function (e) { if (!sw.contains(e.target)) setOpen(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setOpen(false); trigger.focus(); } });
@@ -783,9 +787,41 @@
 
   window.HPI18N = { t: t, add: add, setLang: function (l) { setLang(l, true); }, get lang() { return current; } };
 
+  // Pàgines amb versió estàtica per idioma (guies i blog: /es/..., /va/...).
+  // Cada versió té la seua URL perquè Google les indexe; el selector navega entre elles.
+  function alternates() {
+    var out = {};
+    var links = document.querySelectorAll('link[rel="alternate"][data-hp-lang]');
+    for (var i = 0; i < links.length; i++) {
+      var l = links[i].getAttribute('data-hp-lang');
+      if (l) { try { out[l] = new URL(links[i].getAttribute('href')).pathname; } catch (e) {} }
+    }
+    return out;
+  }
+  function goAlternate(lang, persist) {
+    var alt = alternates()[lang];
+    if (!alt) return false;
+    if (persist) { try { localStorage.setItem('hp_lang', lang); } catch (e) {} }
+    if (alt === location.pathname) return false;
+    location.href = alt + location.hash;
+    return true;
+  }
+
   function init() {
+    var pageLang = document.documentElement.getAttribute('data-hp-page-lang');
+    if (pageLang && LANGS.indexOf(pageLang) > -1) {
+      // Versió estàtica: el text ja està en l'idioma de la pàgina
+      current = pageLang;
+      explicitChoice = true;
+      initSwitch(); syncSelectors(); tagLinks();
+      return;
+    }
     var d = detect();
     explicitChoice = !!d.explicit;
+    if (d.lang !== 'ca') {
+      var alt = alternates()[d.lang];
+      if (alt && alt !== location.pathname) { location.replace(alt + location.hash); return; }
+    }
     initSwitch();
     if (d.lang !== 'ca' || d.explicit) setLang(d.lang, false);
     else { syncSelectors(); tagLinks(); }
