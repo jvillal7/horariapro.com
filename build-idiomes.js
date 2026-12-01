@@ -20,6 +20,7 @@ const CHECK = process.argv.includes('--check');
 
 // Pàgines a traduir: fitxer CA → nom del fitxer a cada idioma
 const PAGES = [
+  { ca: 'guia-guardies-centre-educatiu.html', es: 'guia-guardias-centro-educativo.html', va: 'guia-guardies-centre-educatiu.html' },
   { ca: 'guia-cobertures-professorat.html', es: 'guia-sustituciones-profesorado.html', va: 'guia-cobertures-professorat.html' },
   { ca: 'gestio-pati-absencia-mestre.html', es: 'gestion-patio-ausencia-maestro.html', va: 'gestio-pati-absencia-mestre.html' },
   { ca: 'presentacio-seminari-caps-estudis.html', es: 'presentacion-seminario-jefes-estudios.html', va: 'presentacio-seminari-caps-estudis.html' },
@@ -123,29 +124,38 @@ function translatePage(html, page, lang, tr, missing) {
   html = html.replace(/href="\/(incorporacio\.html|onboarding-escola\.html|accedir\.html)"/g, `href="/$1?lang=${lang}"`);
   html = html.replace(/href="\/(rgpd|avis-legal|politica-privacitat|politica-cookies)\.html"/g, `href="/$1.html?lang=${lang}"`);
 
-  // 5) FAQPage JSON-LD regenerat a partir de les preguntes visibles ja traduïdes
-  html = html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (all, json) => {
+  // 5) JSON-LD: FAQPage a partir de les preguntes visibles; Article amb els camps traduïts
+  html = jsonLd(html, page, lang, T);
+
+  // Enllaços amb una versió per idioma (p. ex. la plantilla): data-href-es / data-href-va
+  html = html.replace(/href="[^"]*"((?:\s+[\w-]+(?:="[^"]*")?)*?\s+data-href-es="([^"]*)"\s+data-href-va="([^"]*)")/g,
+    (all, rest, es, va) => `href="${lang === 'es' ? es : va}"${rest}`);
+
+  // 6) A les versions estàtiques la traducció en viu no cal
+  html = html.replace(/\s*<script src="\/i18n-guies\.js[^"]*"><\/script>/, '');
+  html = html.replace(/(data-lang-current>)CA(<)/g, `$1${lang.toUpperCase()}$2`);
+  return html;
+}
+
+function jsonLd(html, page, lang, T) {
+  return html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (all, json) => {
     let data;
     try { data = JSON.parse(json); } catch (e) { return all; }
     if (data['@type'] === 'FAQPage') {
       const qs = [...html.matchAll(/<div class="faq-item">\s*<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g)];
       const strip = s => decode(s.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
       data.mainEntity = qs.map(q => ({ '@type': 'Question', name: strip(q[1]), acceptedAnswer: { '@type': 'Answer', text: strip(q[2]) } }));
-    } else {
+    } else if (lang !== 'ca') {
       // Altres tipus (Article...): tradueix els camps de text coneguts
       for (const k of ['headline', 'name', 'description', 'inLanguage']) {
         if (typeof data[k] === 'string') data[k] = k === 'inLanguage' ? HTML_LANG[lang] : T(data[k]);
       }
+      if (data.author && typeof data.author.jobTitle === 'string') data.author.jobTitle = T(data.author.jobTitle);
       if (data.url) data.url = urlFor(page, lang);
       if (data.mainEntityOfPage) data.mainEntityOfPage = urlFor(page, lang);
     }
     return `<script type="application/ld+json">\n  ${JSON.stringify(data, null, 2).replace(/\n/g, '\n  ')}\n  </script>`;
   });
-
-  // 6) A les versions estàtiques la traducció en viu no cal
-  html = html.replace(/\s*<script src="\/i18n-guies\.js[^"]*"><\/script>/, '');
-  html = html.replace(/(data-lang-current>)CA(<)/g, `$1${lang.toUpperCase()}$2`);
-  return html;
 }
 
 function hreflangBlock(page) {
@@ -175,7 +185,7 @@ function main() {
       if (!CHECK) {
         fs.mkdirSync(path.join(ROOT, lang), { recursive: true });
         fs.writeFileSync(path.join(ROOT, lang, page[lang]), out);
-        if (lang === LANGS[0]) fs.writeFileSync(caPath, withHreflang(ca, page));
+        if (lang === LANGS[0]) fs.writeFileSync(caPath, withHreflang(jsonLd(ca, page, 'ca', s => s), page));
         total++;
       }
     }

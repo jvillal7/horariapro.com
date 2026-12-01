@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es" data-hp-page-lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guía de guardias de un centro educativo: cómo cuadrarlas cada mañana (con plantilla) — HorariaPro</title>
+  <meta name="description" content="Cómo se cuadran las guardias del profesorado cuando falta alguien: el proceso paso a paso, criterios de prioridad, errores habituales y una plantilla Excel gratuita de cuadrante de guardias." />
+  <link rel="canonical" href="https://horariapro.com/es/guia-guardias-centro-educativo.html" />
+  <!-- hreflang:start -->
+  <link rel="alternate" hreflang="ca" data-hp-lang="ca" href="https://horariapro.com/guia-guardies-centre-educatiu.html" />
+  <link rel="alternate" hreflang="es" data-hp-lang="es" href="https://horariapro.com/es/guia-guardias-centro-educativo.html" />
+  <link rel="alternate" data-hp-lang="va" href="https://horariapro.com/va/guia-guardies-centre-educatiu.html" />
+  <link rel="alternate" hreflang="x-default" href="https://horariapro.com/guia-guardies-centre-educatiu.html" />
+  <!-- hreflang:end -->
+  <link rel="icon" type="image/svg+xml" href="/marca/icona/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://horariapro.com/es/guia-guardias-centro-educativo.html" />
+  <meta property="og:site_name" content="HorariaPro" />
+  <meta property="og:title" content="Guía de guardias de un centro educativo (con plantilla gratuita)" />
+  <meta property="og:description" content="Cómo cuadrar las guardias del profesorado cada mañana, con criterios de prioridad y una plantilla Excel gratuita." />
+  <meta property="og:image" content="https://horariapro.com/og-image.png" />
+  <meta property="og:locale" content="es_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Guía de guardias de un centro educativo: cómo cuadrarlas cada mañana",
+    "description": "Cómo se cuadran las guardias del profesorado cuando falta alguien: el proceso paso a paso, criterios de prioridad, errores habituales y una plantilla Excel gratuita de cuadrante de guardias.",
+    "inLanguage": "es",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "image": "https://horariapro.com/og-image.png",
+    "mainEntityOfPage": "https://horariapro.com/es/guia-guardias-centro-educativo.html",
+    "author": {
+      "@type": "Person",
+      "name": "Jorge Villalba",
+      "jobTitle": "Maestro"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "HorariaPro",
+      "url": "https://horariapro.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://horariapro.com/logo.png"
+      }
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Quién decide quién hace las guardias en un centro educativo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Normalmente la jefatura de estudios, a partir de las horas de guardia que cada docente tiene en su horario y de los criterios que ha acordado el centro. Cuando no hay nadie de guardia disponible, también decide a quién se pide un cambio."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué pasa si no hay nadie de guardia en una franja?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Se busca a alguien con una hora no lectiva en esa franja: apoyo, refuerzo o coordinación, y como último recurso el equipo directivo. También se puede juntar un desdoble si no deja al alumnado sin la atención que necesita."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo se reparten las guardias de forma justa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Llevando un recuento de cuántas ha hecho cada docente y, en igualdad de condiciones, pidiéndola a quien lleva menos. La plantilla de esta guía lo calcula sola a partir del registro diario."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Hay alguna plantilla gratuita para el cuadrante de guardias?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. En esta misma guía puedes descargar una plantilla Excel gratuita con el cuadrante semanal, el registro diario y el recuento de guardias por docente."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --black:   #14271F;
+      --ink:     #1a1a1a;
+      --ink-2:   #444;
+      --ink-3:   #777;
+      --ink-4:   #aaa;
+      --border:  #e8e8e8;
+      --bg:      #fff;
+      --bg-2:    #f7f7f7;
+      --green:    #1A7A4E;
+      --green-lt: #EAF5EE;
+      --r:       12px;
+      --shadow:  0 2px 16px rgba(0,0,0,.07);
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Geist', sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--green); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(30,58,47,.96);
+      backdrop-filter: blur(12px);
+      padding: 0 5%;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 60px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .nav-logo { font-weight: 600; font-size: 18px; color: #fff; text-decoration: none; }
+    .nav-back { font-size: 14px; color: rgba(255,255,255,.6); text-decoration: none; }
+    .nav-back:hover { color: #fff; text-decoration: none; }
+
+    .page-hero {
+      background: var(--bg-2);
+      border-bottom: 1px solid var(--border);
+      padding: 56px 5% 40px;
+    }
+    .page-hero .tag {
+      display: inline-block;
+      background: var(--green-lt);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 100px;
+      margin-bottom: 16px;
+    }
+    .page-hero h1 { font-size: clamp(28px, 4vw, 40px); font-weight: 600; color: var(--ink); max-width: 780px; line-height: 1.25; }
+    .page-hero .updated { font-size: 13px; color: var(--ink-3); margin-top: 12px; }
+
+    .content { max-width: 760px; margin: 0 auto; padding: 56px 5% 40px; }
+    .content .lead { font-size: 18px; color: var(--ink); margin-bottom: 8px; }
+    .content h2 { font-size: 22px; font-weight: 600; color: var(--ink); margin: 44px 0 14px; }
+    .content h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 24px 0 8px; }
+    .content p { color: var(--ink-2); margin-bottom: 14px; }
+    .content ul, .content ol { color: var(--ink-2); padding-left: 22px; margin-bottom: 14px; }
+    .content li { margin-bottom: 8px; padding-left: 4px; }
+
+    .download {
+      border: 1px solid #cfe6d8; background: var(--green-lt); border-radius: var(--r);
+      padding: 22px 24px; margin: 26px 0;
+      display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+    }
+    .download .dl-title { color: var(--ink); font-weight: 600; margin: 0 0 2px; }
+    .download .dl-sub { color: var(--ink-3); font-size: 14px; margin: 0; }
+    .btn-download {
+      background: var(--green); color: #fff; padding: 12px 22px; border-radius: 10px;
+      font-weight: 600; font-size: 14px; white-space: nowrap;
+    }
+    .btn-download:hover { text-decoration: none; background: #156640; }
+
+    .related {
+      background: var(--bg-2); border: 1px solid var(--border); border-radius: var(--r);
+      padding: 16px 20px; margin: 28px 0;
+    }
+    .related span { font-size: 12px; font-weight: 600; color: var(--ink-3); display: block; margin-bottom: 6px; }
+    .related a { display: block; margin-top: 4px; }
+
+    .author {
+      border: 1px solid var(--border); border-radius: var(--r);
+      padding: 18px 20px; margin: 40px 0 0;
+    }
+    .author .author-label { font-size: 12px; font-weight: 600; color: var(--ink-3); margin-bottom: 4px; }
+    .author p { margin: 0; }
+
+    .cta-box { max-width: 760px; margin: 40px auto 0; padding: 0 5%; }
+    .cta-inner {
+      background: var(--black); border-radius: 20px; padding: 40px 32px;
+      text-align: center; color: #fff;
+    }
+    .cta-inner h2 { color: #fff; margin: 0 0 8px; font-size: 22px; font-weight: 600; }
+    .cta-inner p { color: rgba(255,255,255,.65); margin-bottom: 22px; }
+    .cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary {
+      background: #fff; color: var(--black); padding: 12px 24px; border-radius: 10px;
+      font-weight: 600; font-size: 14px; text-decoration: none;
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,.08); color: #fff; padding: 12px 24px; border-radius: 10px;
+      font-weight: 600; font-size: 14px; text-decoration: none; border: 1px solid rgba(255,255,255,.2);
+    }
+
+    .faq-item { margin-bottom: 22px; }
+    .faq-item h3 { margin-bottom: 6px; }
+
+    footer {
+      background: var(--bg-2); border-top: 1px solid var(--border);
+      padding: 32px 5%; margin-top: 56px;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px; font-size: 13px; color: var(--ink-3);
+    }
+    .footer-logo { font-weight: 600; color: var(--ink); }
+    .footer-legal { display: flex; gap: 20px; flex-wrap: wrap; }
+    .footer-legal a { color: var(--ink-3); font-size: 13px; }
+    .footer-legal a:hover { color: var(--green); text-decoration: none; }
+
+    .nav-right { display: flex; align-items: center; gap: 22px; }
+    .nav-guides { position: relative; }
+    .nav-guides summary {
+      list-style: none; cursor: pointer; font-size: 14px; font-weight: 500;
+      color: rgba(255,255,255,.6); display: flex; align-items: center; gap: 5px;
+    }
+    .nav-guides summary::-webkit-details-marker { display: none; }
+    .nav-guides summary:hover, .nav-guides[open] summary { color: #fff; }
+    .nav-guides-caret { font-size: 10px; transition: transform .15s ease; }
+    .nav-guides[open] .nav-guides-caret { transform: rotate(180deg); }
+    .nav-guides-menu {
+      position: absolute; top: calc(100% + 12px); right: 0;
+      background: var(--bg); border: 1px solid var(--border); border-radius: var(--r);
+      box-shadow: var(--shadow); padding: 10px 0; min-width: 270px; z-index: 50;
+    }
+    .nav-guides-cat { font-size: 10.5px; font-weight: 600; color: var(--ink-4); padding: 8px 16px 4px; }
+    .nav-guides-menu a { display: block; padding: 8px 16px; font-size: 13.5px; color: var(--ink); }
+    .nav-guides-menu a:hover { background: var(--bg-2); color: var(--green); text-decoration: none; }
+    .nav-guides-menu a.current { color: var(--green); font-weight: 600; }
+
+    .lang-switch { position: relative; display: inline-flex; flex-shrink: 0; user-select: none; }
+    .lang-switch__trigger { display: inline-flex; align-items: center; gap: 5px; background: transparent; border: 0; cursor: pointer; font-family: inherit; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: rgba(255,255,255,.6); padding: 6px 4px; border-radius: 100px; transition: color .2s ease; }
+    .lang-switch__trigger:hover, .lang-switch[data-open] .lang-switch__trigger { color: #fff; }
+    .lang-switch__caret { transition: transform .25s ease; margin-top: 1px; }
+    .lang-switch[data-open] .lang-switch__caret { transform: rotate(180deg); }
+    .lang-switch__menu { position: absolute; top: calc(100% + 10px); right: 0; min-width: 8.5rem; padding: 5px; list-style: none; background: rgba(18,18,18,.97); border: 1px solid rgba(255,255,255,.12); border-radius: 10px; box-shadow: 0 12px 32px rgba(0,0,0,.35); opacity: 0; visibility: hidden; transform: translateY(-4px); transition: opacity .2s ease, transform .2s ease, visibility .2s ease; z-index: 1200; }
+    .lang-switch[data-open] .lang-switch__menu { opacity: 1; visibility: visible; transform: translateY(0); }
+    .lang-switch__opt { display: block; width: 100%; text-align: left; background: transparent; border: 0; cursor: pointer; font: 500 14px/1.2 inherit; font-family: inherit; color: rgba(255,255,255,.75); border-radius: 6px; padding: 9px 11px; }
+    .lang-switch__opt:hover { color: #fff; background: rgba(255,255,255,.08); }
+    .lang-switch__opt.is-active { color: #fff; font-weight: 600; }
+
+    @media (max-width: 560px) {
+      .nav-back { display: none; }
+      .download { padding: 18px; }
+      .btn-download { width: 100%; text-align: center; }
+    }
+  </style>
+  <link rel="stylesheet" href="/marca.css" />
+</head>
+<body>
+
+<nav>
+  <a href="/?lang=es" class="nav-logo" aria-label="Volver al inicio"><img src="/marca/logo/horaria-pro-sobre-pissarra.svg" alt="HorariaPro" style="height:30px; display:block;" /></a>
+  <div class="nav-right">
+    <details class="nav-guides">
+      <summary>Guías <span class="nav-guides-caret">▾</span></summary>
+      <div class="nav-guides-menu">
+        <div class="nav-guides-cat">Guardias</div>
+        <a href="/es/guia-guardias-centro-educativo.html" class="current">Guía de guardias (con plantilla)</a>
+        <div class="nav-guides-cat">Sustituciones</div>
+        <a href="/es/guia-sustituciones-profesorado.html">Gestión de guardias y sustituciones del profesorado</a>
+        <div class="nav-guides-cat">Patio</div>
+        <a href="/es/gestion-patio-ausencia-maestro.html">¿Quién vigila el patio si falta un maestro?</a>
+      </div>
+    </details>
+    <div class="lang-switch" id="langSwitch">
+      <button type="button" class="lang-switch__trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Idioma" title="Idioma">
+        <span class="lang-switch__current" data-lang-current>ES</span>
+        <svg class="lang-switch__caret" width="9" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <ul class="lang-switch__menu" role="listbox">
+        <li role="presentation"><button type="button" role="option" class="lang-switch__opt" data-set-lang="ca">Català</button></li>
+        <li role="presentation"><button type="button" role="option" class="lang-switch__opt" data-set-lang="va">Valencià</button></li>
+        <li role="presentation"><button type="button" role="option" class="lang-switch__opt" data-set-lang="es">Castellano</button></li>
+      </ul>
+    </div>
+    <a href="/?lang=es" class="nav-back">← Volver al inicio</a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div style="max-width:780px; margin:0 auto;">
+    <div class="tag">Guía para jefaturas de estudios</div>
+    <h1>Guía de guardias de un centro educativo: cómo cuadrarlas cada mañana</h1>
+    <p class="updated">Por Jorge Villalba, maestro y creador de HorariaPro · Actualizado: diciembre de 2026</p>
+  </div>
+</div>
+
+<div class="content">
+
+  <p class="lead">Son las 8:30 y un maestro llama diciendo que hoy no vendrá. A partir de ese momento, alguien —normalmente la jefatura de estudios— tiene pocos minutos para decidir quién hará cada una de sus horas, avisar a todo el mundo y seguir con el día.</p>
+  <p>Esta guía explica cómo se hace hoy en la mayoría de centros, qué criterios se aplican y dónde falla. Al final encontrarás una plantilla Excel gratuita para llevar el cuadrante de guardias.</p>
+
+  <h2>Qué es una guardia (y por qué se complica)</h2>
+  <p>Una guardia es la hora en la que un docente cubre un grupo o un espacio porque la persona que tenía que estar no está. Sobre el papel es sencillo: cada docente tiene algunas horas de guardia en su horario y, cuando falta alguien, quien está de guardia va.</p>
+  <p>En la práctica se complica enseguida: faltan dos personas en la misma franja, quien estaba de guardia tiene una reunión, la ausencia afecta al patio, o el docente ausente tenía un apoyo con alumnado que no puede quedarse sin atención. Entonces ya no basta con mirar quién está de guardia: hay que decidir.</p>
+
+  <h2>Cómo se cuadran hoy, paso a paso</h2>
+  <p>Con pequeñas variaciones, el proceso es el mismo en casi todos los centros:</p>
+  <ol>
+    <li>Saber quién falta y durante cuánto tiempo: todo el día, unas horas concretas o varios días.</li>
+    <li>Mirar el horario del docente ausente para ver, franja a franja, dónde tenía que estar: clase, apoyo, desdoble o patio.</li>
+    <li>Para cada franja, buscar quién está disponible: de guardia, con una hora de apoyo o refuerzo, con una coordinación...</li>
+    <li>Aplicar los criterios del centro para elegir entre las personas disponibles.</li>
+    <li>Avisar a quien cubre y también al tutor o la tutora del grupo, si no es la misma persona.</li>
+    <li>Apuntarlo en algún sitio, para saber al final del trimestre quién ha hecho cuántas guardias.</li>
+  </ol>
+  <p>Hecho con el horario en papel o en un Excel, este proceso puede llevar entre 30 y 60 minutos cada mañana que falta alguien, y vuelve a empezar si a media mañana llega otra ausencia.</p>
+
+  <h2>Criterios de prioridad habituales</h2>
+  <p>Cada centro tiene los suyos, y a menudo no están escritos en ninguna parte: los sabe la jefatura de estudios. Este es el orden más habitual, de primera a última opción:</p>
+  <ol>
+    <li>Docente con hora de guardia en esa franja.</li>
+    <li>Docente de apoyo o refuerzo del mismo ciclo, que ya conoce al grupo.</li>
+    <li>Docente de apoyo o refuerzo de otro ciclo.</li>
+    <li>Un desdoble o medio grupo que se puede juntar, si no deja sin atención a alumnado que la necesita.</li>
+    <li>Docente con hora de coordinación.</li>
+    <li>Equipo directivo, como último recurso.</li>
+  </ol>
+  <p>Y unas cuantas restricciones que conviene tener presentes:</p>
+  <ul>
+    <li>No retirar el apoyo al alumnado con necesidades educativas para cubrir otra clase.</li>
+    <li>No dejar el patio con menos adultos de los previstos.</li>
+    <li>No hacer que cubra siempre la misma persona: las guardias deben repartirse de forma equilibrada.</li>
+    <li>Respetar el máximo de guardias semanales que el centro haya acordado para cada docente.</li>
+  </ul>
+
+  <h2>Dónde falla el sistema manual</h2>
+  <p>No es cuestión de hacerlo mejor o peor: con papel y memoria, los errores son previsibles.</p>
+  <ul>
+    <li>Se olvida el patio. Los turnos de patio suelen estar en un documento aparte y es fácil no mirarlo.</li>
+    <li>Siempre cubre la misma persona. Sin un recuento, quien está más a mano acaba haciendo más guardias que nadie.</li>
+    <li>La tutora no se entera. Se avisa a quien cubre, pero no a quien tiene que saber qué ha pasado con su grupo.</li>
+    <li>Las ausencias de varios días se rehacen cada mañana, como si fueran nuevas.</li>
+    <li>No queda registro. Al cabo de tres meses nadie sabe cuántas guardias ha hecho cada uno.</li>
+  </ul>
+
+  <h2 id="plantilla">Plantilla gratuita de cuadrante de guardias</h2>
+  <p>Para ordenarlo sin cambiar de herramienta, hemos preparado una plantilla Excel (también funciona con Google Sheets y LibreOffice) con:</p>
+  <ul>
+    <li>La lista de docentes, con el rol y el máximo de guardias por semana.</li>
+    <li>Los criterios de prioridad del centro, para tenerlos a mano cuando hay que decidir deprisa.</li>
+    <li>Un cuadrante semanal con quién está de guardia en cada franja, patio incluido.</li>
+    <li>Un registro diario con listas desplegables: quién falta, quién cubre, el grupo y si se ha avisado.</li>
+    <li>Un recuento automático de cuántas guardias ha hecho cada docente, en total y en los últimos 30 días.</li>
+  </ul>
+  <div class="download">
+    <div>
+      <p class="dl-title">Plantilla de cuadrante de guardias (.xlsx)</p>
+      <p class="dl-sub">Gratuita, sin registro. En castellano.</p>
+    </div>
+    <a class="btn-download" href="/plantilles/plantilla-cuadrante-guardias.xlsx" data-href-es="/plantilles/plantilla-cuadrante-guardias.xlsx" data-href-va="/plantilles/plantilla-quadrant-guardies-va.xlsx" download data-track="descarrega_plantilla_guardies">Descargar la plantilla</a>
+  </div>
+
+  <h2>La misma mañana, con HorariaPro</h2>
+  <p>La plantilla ayuda a ordenar y a repartir mejor, pero la decisión sigue siendo manual. HorariaPro hace la parte que consume el tiempo:</p>
+  <ul>
+    <li>El docente avisa de la ausencia desde el móvil y la jefatura de estudios recibe el aviso al instante.</li>
+    <li>La IA propone quién cubre cada franja con el horario real del centro y vuestros criterios, patio incluido.</li>
+    <li>La jefatura de estudios confirma o cambia la propuesta con un clic.</li>
+    <li>Todas las personas afectadas reciben un correo: quien cubre, la tutora y quien haga falta.</li>
+    <li>Todo queda registrado, con el recuento de guardias de cada docente.</li>
+  </ul>
+  <p>Lo que eran 30-60 minutos se queda en unos minutos.</p>
+
+  <div class="related">
+    <span>Relacionado</span>
+    <a href="/es/guia-sustituciones-profesorado.html">Gestión de guardias y sustituciones del profesorado: guía completa →</a>
+    <a href="/es/gestion-patio-ausencia-maestro.html">¿Quién vigila el patio si falta un maestro? →</a>
+  </div>
+
+  <h2>Preguntas frecuentes</h2>
+
+  <div class="faq-item">
+    <h3>¿Quién decide quién hace las guardias en un centro educativo?</h3>
+    <p>Normalmente la jefatura de estudios, a partir de las horas de guardia que cada docente tiene en su horario y de los criterios que ha acordado el centro. Cuando no hay nadie de guardia disponible, también decide a quién se pide un cambio.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>¿Qué pasa si no hay nadie de guardia en una franja?</h3>
+    <p>Se busca a alguien con una hora no lectiva en esa franja: apoyo, refuerzo o coordinación, y como último recurso el equipo directivo. También se puede juntar un desdoble si no deja al alumnado sin la atención que necesita.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>¿Cómo se reparten las guardias de forma justa?</h3>
+    <p>Llevando un recuento de cuántas ha hecho cada docente y, en igualdad de condiciones, pidiéndola a quien lleva menos. La plantilla de esta guía lo calcula sola a partir del registro diario.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>¿Hay alguna plantilla gratuita para el cuadrante de guardias?</h3>
+    <p>Sí. En esta misma guía puedes descargar una plantilla Excel gratuita con el cuadrante semanal, el registro diario y el recuento de guardias por docente.</p>
+  </div>
+
+  <div class="author">
+    <p class="author-label">Sobre el autor</p>
+    <p>Jorge Villalba es maestro en Cataluña y ha creado HorariaPro después de ver, cada mañana, el tiempo que se pierde cuadrando guardias.</p>
+  </div>
+
+</div>
+
+<div class="cta-box">
+  <div class="cta-inner">
+    <h2>¿Quieres verlo con tu horario real?</h2>
+    <p>Prueba gratuita, configuración en minutos.</p>
+    <div class="cta-btns">
+      <a href="/incorporacio.html?lang=es" class="btn-primary">Integra HorariaPro ahora mismo</a>
+      <a href="/?lang=es#preus" class="btn-secondary">Ver precios</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-logo"><img src="/marca/logo/horaria-pro-sobre-clar.svg" alt="Horaria Pro" style="height:24px;" /></div>
+  <div class="footer-legal">
+    <a href="/es/blog.html">Blog</a>
+    <a href="/rgpd.html?lang=es">RGPD</a>
+    <a href="/avis-legal.html?lang=es">Aviso legal</a>
+    <a href="/politica-privacitat.html?lang=es">Política de privacidad</a>
+    <a href="/politica-cookies.html?lang=es">Política de cookies</a>
+  </div>
+  <div>© 2026 HorariaPro. Todos los derechos reservados.</div>
+</footer>
+
+<script src="/i18n.js?v=7"></script>
+<script src="/analytics.js" defer></script>
+<script src="/marca.js" defer></script>
+</body>
+</html>

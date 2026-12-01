@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia de guàrdies d'un centre educatiu: com quadrar-les cada matí (amb plantilla) — HorariaPro</title>
+  <meta name="description" content="Com es quadren les guàrdies del professorat quan falta algú: el procés pas a pas, criteris de prioritat, errors habituals i una plantilla Excel gratuïta de quadrant de guàrdies." />
+  <link rel="canonical" href="https://horariapro.com/guia-guardies-centre-educatiu.html" />
+  <!-- hreflang:start -->
+  <link rel="alternate" hreflang="ca" data-hp-lang="ca" href="https://horariapro.com/guia-guardies-centre-educatiu.html" />
+  <link rel="alternate" hreflang="es" data-hp-lang="es" href="https://horariapro.com/es/guia-guardias-centro-educativo.html" />
+  <link rel="alternate" data-hp-lang="va" href="https://horariapro.com/va/guia-guardies-centre-educatiu.html" />
+  <link rel="alternate" hreflang="x-default" href="https://horariapro.com/guia-guardies-centre-educatiu.html" />
+  <!-- hreflang:end -->
+  <link rel="icon" type="image/svg+xml" href="/marca/icona/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://horariapro.com/guia-guardies-centre-educatiu.html" />
+  <meta property="og:site_name" content="HorariaPro" />
+  <meta property="og:title" content="Guia de guàrdies d'un centre educatiu (amb plantilla gratuïta)" />
+  <meta property="og:description" content="Com quadrar les guàrdies del professorat cada matí, amb criteris de prioritat i una plantilla Excel gratuïta." />
+  <meta property="og:image" content="https://horariapro.com/og-image.png" />
+  <meta property="og:locale" content="ca_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Guia de guàrdies d'un centre educatiu: com quadrar-les cada matí",
+    "description": "Com es quadren les guàrdies del professorat quan falta algú: el procés pas a pas, criteris de prioritat, errors habituals i una plantilla Excel gratuïta de quadrant de guàrdies.",
+    "inLanguage": "ca",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "image": "https://horariapro.com/og-image.png",
+    "mainEntityOfPage": "https://horariapro.com/guia-guardies-centre-educatiu.html",
+    "author": {
+      "@type": "Person",
+      "name": "Jorge Villalba",
+      "jobTitle": "Mestre"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "HorariaPro",
+      "url": "https://horariapro.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://horariapro.com/logo.png"
+      }
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qui decideix qui fa les guàrdies en un centre educatiu?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Normalment el cap d'estudis, a partir de les hores de guàrdia que cada docent té a l'horari i dels criteris que ha acordat el centre. Quan no hi ha ningú de guàrdia disponible, també decideix a qui es demana un canvi."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Què passa si no hi ha ningú de guàrdia en una franja?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Es busca algú amb una hora no lectiva en aquesta franja: suport, reforç o coordinació, i com a últim recurs l'equip directiu. També es pot ajuntar un desdoblament si no deixa l'alumnat sense l'atenció que necessita."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Com es reparteixen les guàrdies de manera justa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Portant un recompte de quantes n'ha fet cada docent i, en igualtat de condicions, demanant-la a qui en porta menys. La plantilla d'aquesta guia ho calcula sola a partir del registre diari."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hi ha alguna plantilla gratuïta per al quadrant de guàrdies?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. En aquesta mateixa guia pots descarregar una plantilla Excel gratuïta amb el quadrant setmanal, el registre diari i el recompte de guàrdies per docent."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --black:   #14271F;
+      --ink:     #1a1a1a;
+      --ink-2:   #444;
+      --ink-3:   #777;
+      --ink-4:   #aaa;
+      --border:  #e8e8e8;
+      --bg:      #fff;
+      --bg-2:    #f7f7f7;
+      --green:    #1A7A4E;
+      --green-lt: #EAF5EE;
+      --r:       12px;
+      --shadow:  0 2px 16px rgba(0,0,0,.07);
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Geist', sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--green); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(30,58,47,.96);
+      backdrop-filter: blur(12px);
+      padding: 0 5%;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 60px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .nav-logo { font-weight: 600; font-size: 18px; color: #fff; text-decoration: none; }
+    .nav-back { font-size: 14px; color: rgba(255,255,255,.6); text-decoration: none; }
+    .nav-back:hover { color: #fff; text-decoration: none; }
+
+    .page-hero {
+      background: var(--bg-2);
+      border-bottom: 1px solid var(--border);
+      padding: 56px 5% 40px;
+    }
+    .page-hero .tag {
+      display: inline-block;
+      background: var(--green-lt);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 100px;
+      margin-bottom: 16px;
+    }
+    .page-hero h1 { font-size: clamp(28px, 4vw, 40px); font-weight: 600; color: var(--ink); max-width: 780px; line-height: 1.25; }
+    .page-hero .updated { font-size: 13px; color: var(--ink-3); margin-top: 12px; }
+
+    .content { max-width: 760px; margin: 0 auto; padding: 56px 5% 40px; }
+    .content .lead { font-size: 18px; color: var(--ink); margin-bottom: 8px; }
+    .content h2 { font-size: 22px; font-weight: 600; color: var(--ink); margin: 44px 0 14px; }
+    .content h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 24px 0 8px; }
+    .content p { color: var(--ink-2); margin-bottom: 14px; }
+    .content ul, .content ol { color: var(--ink-2); padding-left: 22px; margin-bottom: 14px; }
+    .content li { margin-bottom: 8px; padding-left: 4px; }
+
+    .download {
+      border: 1px solid #cfe6d8; background: var(--green-lt); border-radius: var(--r);
+      padding: 22px 24px; margin: 26px 0;
+      display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+    }
+    .download .dl-title { color: var(--ink); font-weight: 600; margin: 0 0 2px; }
+    .download .dl-sub { color: var(--ink-3); font-size: 14px; margin: 0; }
+    .btn-download {
+      background: var(--green); color: #fff; padding: 12px 22px; border-radius: 10px;
+      font-weight: 600; font-size: 14px; white-space: nowrap;
+    }
+    .btn-download:hover { text-decoration: none; background: #156640; }
+
+    .related {
+      background: var(--bg-2); border: 1px solid var(--border); border-radius: var(--r);
+      padding: 16px 20px; margin: 28px 0;
+    }
+    .related span { font-size: 12px; font-weight: 600; color: var(--ink-3); display: block; margin-bottom: 6px; }
+    .related a { display: block; margin-top: 4px; }
+
+    .author {
+      border: 1px solid var(--border); border-radius: var(--r);
+      padding: 18px 20px; margin: 40px 0 0;
+    }
+    .author .author-label { font-size: 12px; font-weight: 600; color: var(--ink-3); margin-bottom: 4px; }
+    .author p { margin: 0; }
+
+    .cta-box { max-width: 760px; margin: 40px auto 0; padding: 0 5%; }
+    .cta-inner {
+      background: var(--black); border-radius: 20px; padding: 40px 32px;
+      text-align: center; color: #fff;
+    }
+    .cta-inner h2 { color: #fff; margin: 0 0 8px; font-size: 22px; font-weight: 600; }
+    .cta-inner p { color: rgba(255,255,255,.65); margin-bottom: 22px; }
+    .cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary {
+      background: #fff; color: var(--black); padding: 12px 24px; border-radius: 10px;
+      font-weight: 600; font-size: 14px; text-decoration: none;
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,.08); color: #fff; padding: 12px 24px; border-radius: 10px;
+      font-weight: 600; font-size: 14px; text-decoration: none; border: 1px solid rgba(255,255,255,.2);
+    }
+
+    .faq-item { margin-bottom: 22px; }
+    .faq-item h3 { margin-bottom: 6px; }
+
+    footer {
+      background: var(--bg-2); border-top: 1px solid var(--border);
+      padding: 32px 5%; margin-top: 56px;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px; font-size: 13px; color: var(--ink-3);
+    }
+    .footer-logo { font-weight: 600; color: var(--ink); }
+    .footer-legal { display: flex; gap: 20px; flex-wrap: wrap; }
+    .footer-legal a { color: var(--ink-3); font-size: 13px; }
+    .footer-legal a:hover { color: var(--green); text-decoration: none; }
+
+    .nav-right { display: flex; align-items: center; gap: 22px; }
+    .nav-guides { position: relative; }
+    .nav-guides summary {
+      list-style: none; cursor: pointer; font-size: 14px; font-weight: 500;
+      color: rgba(255,255,255,.6); display: flex; align-items: center; gap: 5px;
+    }
+    .nav-guides summary::-webkit-details-marker { display: none; }
+    .nav-guides summary:hover, .nav-guides[open] summary { color: #fff; }
+    .nav-guides-caret { font-size: 10px; transition: transform .15s ease; }
+    .nav-guides[open] .nav-guides-caret { transform: rotate(180deg); }
+    .nav-guides-menu {
+      position: absolute; top: calc(100% + 12px); right: 0;
+      background: var(--bg); border: 1px solid var(--border); border-radius: var(--r);
+      box-shadow: var(--shadow); padding: 10px 0; min-width: 270px; z-index: 50;
+    }
+    .nav-guides-cat { font-size: 10.5px; font-weight: 600; color: var(--ink-4); padding: 8px 16px 4px; }
+    .nav-guides-menu a { display: block; padding: 8px 16px; font-size: 13.5px; color: var(--ink); }
+    .nav-guides-menu a:hover { background: var(--bg-2); color: var(--green); text-decoration: none; }
+    .nav-guides-menu a.current { color: var(--green); font-weight: 600; }
+
+    .lang-switch { position: relative; display: inline-flex; flex-shrink: 0; user-select: none; }
+    .lang-switch__trigger { display: inline-flex; align-items: center; gap: 5px; background: transparent; border: 0; cursor: pointer; font-family: inherit; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: rgba(255,255,255,.6); padding: 6px 4px; border-radius: 100px; transition: color .2s ease; }
+    .lang-switch__trigger:hover, .lang-switch[data-open] .lang-switch__trigger { color: #fff; }
+    .lang-switch__caret { transition: transform .25s ease; margin-top: 1px; }
+    .lang-switch[data-open] .lang-switch__caret { transform: rotate(180deg); }
+    .lang-switch__menu { position: absolute; top: calc(100% + 10px); right: 0; min-width: 8.5rem; padding: 5px; list-style: none; background: rgba(18,18,18,.97); border: 1px solid rgba(255,255,255,.12); border-radius: 10px; box-shadow: 0 12px 32px rgba(0,0,0,.35); opacity: 0; visibility: hidden; transform: translateY(-4px); transition: opacity .2s ease, transform .2s ease, visibility .2s ease; z-index: 1200; }
+    .lang-switch[data-open] .lang-switch__menu { opacity: 1; visibility: visible; transform: translateY(0); }
+    .lang-switch__opt { display: block; width: 100%; text-align: left; background: transparent; border: 0; cursor: pointer; font: 500 14px/1.2 inherit; font-family: inherit; color: rgba(255,255,255,.75); border-radius: 6px; padding: 9px 11px; }
+    .lang-switch__opt:hover { color: #fff; background: rgba(255,255,255,.08); }
+    .lang-switch__opt.is-active { color: #fff; font-weight: 600; }
+
+    @media (max-width: 560px) {
+      .nav-back { display: none; }
+      .download { padding: 18px; }
+      .btn-download { width: 100%; text-align: center; }
+    }
+  </style>
+  <link rel="stylesheet" href="/marca.css" />
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo" aria-label="Tornar a l'inici"><img src="/marca/logo/horaria-pro-sobre-pissarra.svg" alt="HorariaPro" style="height:30px; display:block;" /></a>
+  <div class="nav-right">
+    <details class="nav-guides">
+      <summary>Guies <span class="nav-guides-caret">▾</span></summary>
+      <div class="nav-guides-menu">
+        <div class="nav-guides-cat">Guàrdies</div>
+        <a href="/guia-guardies-centre-educatiu.html" class="current">Guia de guàrdies (amb plantilla)</a>
+        <div class="nav-guides-cat">Cobertures</div>
+        <a href="/guia-cobertures-professorat.html">Gestió de cobertures del professorat</a>
+        <div class="nav-guides-cat">Pati</div>
+        <a href="/gestio-pati-absencia-mestre.html">Qui vigila el pati si falta un mestre?</a>
+      </div>
+    </details>
+    <div class="lang-switch" id="langSwitch">
+      <button type="button" class="lang-switch__trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Idioma" title="Idioma">
+        <span class="lang-switch__current" data-lang-current>CA</span>
+        <svg class="lang-switch__caret" width="9" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <ul class="lang-switch__menu" role="listbox">
+        <li role="presentation"><button type="button" role="option" class="lang-switch__opt" data-set-lang="ca">Català</button></li>
+        <li role="presentation"><button type="button" role="option" class="lang-switch__opt" data-set-lang="va">Valencià</button></li>
+        <li role="presentation"><button type="button" role="option" class="lang-switch__opt" data-set-lang="es">Castellano</button></li>
+      </ul>
+    </div>
+    <a href="/" class="nav-back">← Tornar a l'inici</a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div style="max-width:780px; margin:0 auto;">
+    <div class="tag">Guia per a caps d'estudis</div>
+    <h1>Guia de guàrdies d'un centre educatiu: com quadrar-les cada matí</h1>
+    <p class="updated">Per Jorge Villalba, mestre i creador d'HorariaPro · Actualitzat: desembre de 2026</p>
+  </div>
+</div>
+
+<div class="content">
+
+  <p class="lead">Són les 8:30 i un mestre truca dient que avui no vindrà. A partir d'aquest moment, algú —normalment el cap d'estudis— té pocs minuts per decidir qui farà cadascuna de les seves hores, avisar tothom i continuar amb el dia.</p>
+  <p>Aquesta guia explica com es fa avui a la majoria de centres, quins criteris s'hi apliquen i on falla. Al final trobaràs una plantilla Excel gratuïta per portar el quadrant de guàrdies.</p>
+
+  <h2>Què és una guàrdia (i per què es complica)</h2>
+  <p>Una guàrdia és l'hora en què un docent cobreix un grup o un espai perquè la persona que hi havia de ser no hi és. Sobre el paper és senzill: cada docent té algunes hores de guàrdia a l'horari i, quan falta algú, qui està de guàrdia hi va.</p>
+  <p>A la pràctica es complica de seguida: falten dues persones a la mateixa franja, qui estava de guàrdia té una reunió, l'absència afecta el pati, o el docent absent tenia un suport amb alumnat que no es pot quedar sense atenció. Llavors ja no n'hi ha prou amb mirar qui està de guàrdia: cal decidir.</p>
+
+  <h2>Com es quadren avui, pas a pas</h2>
+  <p>Amb petites variacions, el procés és el mateix a gairebé tots els centres:</p>
+  <ol>
+    <li>Saber qui falta i durant quant de temps: tot el dia, unes hores concretes o diversos dies.</li>
+    <li>Mirar l'horari del docent absent per veure, franja a franja, on havia de ser: classe, suport, desdoblament o pati.</li>
+    <li>Per a cada franja, buscar qui està disponible: de guàrdia, amb una hora de suport o reforç, amb una coordinació...</li>
+    <li>Aplicar els criteris del centre per triar entre les persones disponibles.</li>
+    <li>Avisar qui cobreix i també el tutor o la tutora del grup, si no és la mateixa persona.</li>
+    <li>Apuntar-ho en algun lloc, per saber al final del trimestre qui ha fet quantes guàrdies.</li>
+  </ol>
+  <p>Fet amb l'horari en paper o en un Excel, aquest procés pot portar entre 30 i 60 minuts cada matí que falta algú, i torna a començar si a mig matí arriba una altra absència.</p>
+
+  <h2>Criteris de prioritat habituals</h2>
+  <p>Cada centre té els seus, i sovint no estan escrits enlloc: els sap el cap d'estudis. Aquest és l'ordre més habitual, de primera a última opció:</p>
+  <ol>
+    <li>Docent amb hora de guàrdia en aquesta franja.</li>
+    <li>Docent de suport o reforç del mateix cicle, que ja coneix el grup.</li>
+    <li>Docent de suport o reforç d'un altre cicle.</li>
+    <li>Un desdoblament o mig grup que es pot ajuntar, si no deixa sense atenció alumnat que la necessita.</li>
+    <li>Docent amb hora de coordinació.</li>
+    <li>Equip directiu, com a últim recurs.</li>
+  </ol>
+  <p>I unes quantes restriccions que convé tenir presents:</p>
+  <ul>
+    <li>No retirar el suport a l'alumnat amb necessitats educatives per cobrir una altra classe.</li>
+    <li>No deixar el pati amb menys adults dels previstos.</li>
+    <li>No fer que cobreixi sempre la mateixa persona: les guàrdies s'han de repartir de manera equilibrada.</li>
+    <li>Respectar el màxim de guàrdies setmanals que el centre hagi acordat per a cada docent.</li>
+  </ul>
+
+  <h2>On falla el sistema manual</h2>
+  <p>No és qüestió de fer-ho millor o pitjor: amb paper i memòria, els errors són previsibles.</p>
+  <ul>
+    <li>S'oblida el pati. Els torns de pati solen estar en un document a part i és fàcil no mirar-lo.</li>
+    <li>Sempre cobreix la mateixa persona. Sense un recompte, qui està més a mà acaba fent més guàrdies que ningú.</li>
+    <li>La tutora no se n'assabenta. S'avisa qui cobreix, però no qui ha de saber què ha passat amb el seu grup.</li>
+    <li>Les absències de diversos dies es refan cada matí, com si fossin noves.</li>
+    <li>No en queda registre. Al cap de tres mesos ningú sap quantes guàrdies ha fet cadascú.</li>
+  </ul>
+
+  <h2 id="plantilla">Plantilla gratuïta de quadrant de guàrdies</h2>
+  <p>Per ordenar-ho sense canviar d'eina, hem preparat una plantilla Excel (també funciona amb Google Sheets i LibreOffice) amb:</p>
+  <ul>
+    <li>La llista de docents, amb el rol i el màxim de guàrdies per setmana.</li>
+    <li>Els criteris de prioritat del centre, per tenir-los a mà quan has de decidir de pressa.</li>
+    <li>Un quadrant setmanal amb qui està de guàrdia a cada franja, pati inclòs.</li>
+    <li>Un registre diari amb llistes desplegables: qui falta, qui cobreix, el grup i si s'ha avisat.</li>
+    <li>Un recompte automàtic de quantes guàrdies ha fet cada docent, en total i en els últims 30 dies.</li>
+  </ul>
+  <div class="download">
+    <div>
+      <p class="dl-title">Plantilla de quadrant de guàrdies (.xlsx)</p>
+      <p class="dl-sub">Gratuïta, sense registre. En català.</p>
+    </div>
+    <a class="btn-download" href="/plantilles/plantilla-quadrant-guardies.xlsx" data-href-es="/plantilles/plantilla-cuadrante-guardias.xlsx" data-href-va="/plantilles/plantilla-quadrant-guardies-va.xlsx" download data-track="descarrega_plantilla_guardies">Descarregar la plantilla</a>
+  </div>
+
+  <h2>El mateix matí, amb HorariaPro</h2>
+  <p>La plantilla ajuda a ordenar i a repartir millor, però la decisió continua sent manual. HorariaPro fa la part que consumeix el temps:</p>
+  <ul>
+    <li>El docent avisa de l'absència des del mòbil i el cap d'estudis rep l'avís a l'instant.</li>
+    <li>La IA proposa qui cobreix cada franja amb l'horari real del centre i els vostres criteris, pati inclòs.</li>
+    <li>El cap d'estudis confirma o canvia la proposta amb un clic.</li>
+    <li>Totes les persones afectades reben un correu: qui cobreix, la tutora i qui calgui.</li>
+    <li>Tot queda registrat, amb el recompte de guàrdies de cada docent.</li>
+  </ul>
+  <p>El que eren 30-60 minuts es queda en uns minuts.</p>
+
+  <div class="related">
+    <span>Relacionat</span>
+    <a href="/guia-cobertures-professorat.html">Gestió de cobertures del professorat: guia completa →</a>
+    <a href="/gestio-pati-absencia-mestre.html">Qui vigila el pati si falta un mestre? →</a>
+  </div>
+
+  <h2>Preguntes freqüents</h2>
+
+  <div class="faq-item">
+    <h3>Qui decideix qui fa les guàrdies en un centre educatiu?</h3>
+    <p>Normalment el cap d'estudis, a partir de les hores de guàrdia que cada docent té a l'horari i dels criteris que ha acordat el centre. Quan no hi ha ningú de guàrdia disponible, també decideix a qui es demana un canvi.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Què passa si no hi ha ningú de guàrdia en una franja?</h3>
+    <p>Es busca algú amb una hora no lectiva en aquesta franja: suport, reforç o coordinació, i com a últim recurs l'equip directiu. També es pot ajuntar un desdoblament si no deixa l'alumnat sense l'atenció que necessita.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Com es reparteixen les guàrdies de manera justa?</h3>
+    <p>Portant un recompte de quantes n'ha fet cada docent i, en igualtat de condicions, demanant-la a qui en porta menys. La plantilla d'aquesta guia ho calcula sola a partir del registre diari.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Hi ha alguna plantilla gratuïta per al quadrant de guàrdies?</h3>
+    <p>Sí. En aquesta mateixa guia pots descarregar una plantilla Excel gratuïta amb el quadrant setmanal, el registre diari i el recompte de guàrdies per docent.</p>
+  </div>
+
+  <div class="author">
+    <p class="author-label">Sobre l'autor</p>
+    <p>Jorge Villalba és mestre a Catalunya i ha creat HorariaPro després de veure, cada matí, el temps que es perd quadrant guàrdies.</p>
+  </div>
+
+</div>
+
+<div class="cta-box">
+  <div class="cta-inner">
+    <h2>Vols veure-ho amb el teu horari real?</h2>
+    <p>Prova gratuïta, configuració en minuts.</p>
+    <div class="cta-btns">
+      <a href="/incorporacio.html" class="btn-primary">Integra HorariaPro ara mateix</a>
+      <a href="/#preus" class="btn-secondary">Veure preus</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-logo"><img src="/marca/logo/horaria-pro-sobre-clar.svg" alt="Horaria Pro" style="height:24px;" /></div>
+  <div class="footer-legal">
+    <a href="/blog.html">Blog</a>
+    <a href="/rgpd.html">RGPD</a>
+    <a href="/avis-legal.html">Avís legal</a>
+    <a href="/politica-privacitat.html">Política de privacitat</a>
+    <a href="/politica-cookies.html">Política de galetes</a>
+  </div>
+  <div>© 2026 HorariaPro. Tots els drets reservats.</div>
+</footer>
+
+<script src="/i18n.js?v=7"></script>
+<script src="/i18n-guies.js?v=3"></script>
+<script src="/analytics.js" defer></script>
+<script src="/marca.js" defer></script>
+</body>
+</html>
