@@ -20,6 +20,7 @@ const CHECK = process.argv.includes('--check');
 
 // Pàgines a traduir: fitxer CA → nom del fitxer a cada idioma
 const PAGES = [
+  { ca: 'cas-real-mati-mes-absencies.html', es: 'caso-real-manana-mas-ausencias.html', va: 'cas-real-mati-mes-absencies.html' },
   { ca: 'model-normes-guardies.html', es: 'modelo-normas-guardias.html', va: 'model-normes-guardies.html' },
   { ca: 'absencies-educacio-especial-cee-siei.html', es: 'ausencias-educacion-especial.html', va: 'absencies-educacio-especial.html' },
   { ca: 'guardies-institut-secundaria.html', es: 'guardias-instituto-secundaria.html', va: 'guardies-institut-secundaria.html' },
