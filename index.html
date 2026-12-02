@@ -1084,7 +1084,7 @@
     footer {
       background: var(--bg-2);
       border-top: 1px solid var(--border);
-      padding: 32px 5% 104px; /* espai perquè els botons flotants quedin per sota del text */
+      padding: 32px 5%;
       display: flex; align-items: center; justify-content: space-between;
       flex-wrap: wrap; gap: 12px;
       font-size: 13px; color: var(--ink-3);
@@ -3025,6 +3025,31 @@
       if (ig) ig.classList.add('raised');
     }
   });
+
+  /* ── BOTONS FLOTANTS: no trepitgen el peu; s'aturen damunt la secció verda ── */
+  (function () {
+    var btns = ['whatsappFloat', 'instagramFloat'];
+    var ticking = false;
+    function place() {
+      ticking = false;
+      var ft = document.querySelector('footer');
+      if (!ft) return;
+      var overlap = Math.max(0, window.innerHeight - ft.getBoundingClientRect().top);
+      btns.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        el.style.bottom = '';
+        if (overlap > 0) {
+          var base = parseFloat(getComputedStyle(el).bottom) || 20;
+          el.style.bottom = (base + overlap) + 'px';
+        }
+      });
+    }
+    function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(place); } }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    document.addEventListener('DOMContentLoaded', place);
+  })();
 
   /* ── FAQ ACCORDION ── */
   function toggleFaq(btn) {
